@@ -1,6 +1,6 @@
 import { View, div, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
-import { appHome, playSound, readTextFile, theme, writeTextFile } from "herdr";
+import { appHome, playSound, props, readTextFile, theme, writeTextFile } from "herdr";
 
 const ALERTS = {
   blocked: "mods/age-of-empires/aoe-barracks.mp3",
@@ -58,6 +58,10 @@ export default class AgeOfEmpires extends View {
 
   render(cx) {
     const t = theme();
+    if (props()?.previewOnly) {
+      return div().size_full().bg("#10130f").items_center().justify_center()
+        .child(image("mods/age-of-empires/aoe2-gameplay.png").size_full());
+    }
     return v_flex().size_full().overflow_y_scrollbar().gap(12).p(14)
       .bg(t.surface).text_color(t.foreground)
       .child(v_flex().gap(3)
