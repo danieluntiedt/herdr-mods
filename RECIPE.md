@@ -12,7 +12,7 @@ Preview plays the matching MP3 and updates the status line. Apply both alert sou
 
 ## Built from
 
-Create `mods/age-of-empires/mod.json` with `place: "right"`, `size: 360`, and title `Age of Empires II`. `mods/age-of-empires/main.js` exports a `View` that draws the image, two alert rows, preview buttons, apply button, and feedback. It calls `theme()`, `appHome()`, `readTextFile()`, `writeTextFile()`, and `playSound()` from `herdr`; it runs no programs and makes no network calls. The MP3 paths are relative to the Herdr app folder: `mods/age-of-empires/aoe-barracks.mp3` for blocked and `mods/age-of-empires/aoe-siege-workshop.mp3` for done. `aoe2-gameplay.png` is the panel artwork. There is no `keys.json` snippet because the panel has no keyboard actions.
+Create `mods/age-of-empires/mod.json` with `place: "right"`, `size: 360`, and title `Pings from the Feudal Age`. `mods/age-of-empires/main.js` exports a `View` that draws the image, two alert rows, preview buttons, apply button, and feedback. It calls `theme()`, `appHome()`, `readTextFile()`, `writeTextFile()`, and `playSound()` from `herdr`; it runs no programs and makes no network calls. The MP3 paths are relative to the Herdr app folder: `mods/age-of-empires/aoe-barracks.mp3` for blocked and `mods/age-of-empires/aoe-siege-workshop.mp3` for done. `aoe2-gameplay.png` is the panel artwork. There is no `keys.json` snippet because the panel has no keyboard actions.
 
 ## Watch out
 
